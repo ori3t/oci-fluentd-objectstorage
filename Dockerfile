@@ -22,7 +22,6 @@ ARG FLUENTD_VERSION=1.16.3
 ARG RELEASE_VERSION=1.15.3
 
 LABEL description="Fluentd Oracle Linux Container image for OGL" \
-      maintainer="Oracle University IT" \
       vendor="Fluent" \
       version="${RELEASE_VERSION}" \
       org.opencontainers.image.title="Fluentd" \
